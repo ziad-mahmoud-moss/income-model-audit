@@ -1,0 +1,58 @@
+[
+  {
+    "rules": [
+      "marital_status_Married-civ-spouse = 1; follow marital_status_Married-civ-spouse > 0.5",
+      "education_num = 12; follow education_num <= 12.5",
+      "capital_gain = 0; follow capital_gain <= 5.1e+03",
+      "education_num = 12; follow education_num > 8.5"
+    ],
+    "leaf_positive_fraction": 0.33775723232925736,
+    "threshold": 0.3,
+    "prediction": 1,
+    "outcome": "TP",
+    "row_id": 3,
+    "actual": 1
+  },
+  {
+    "rules": [
+      "marital_status_Married-civ-spouse = 1; follow marital_status_Married-civ-spouse > 0.5",
+      "education_num = 9; follow education_num <= 12.5",
+      "capital_gain = 0; follow capital_gain <= 5.1e+03",
+      "education_num = 9; follow education_num > 8.5"
+    ],
+    "leaf_positive_fraction": 0.33775723232925736,
+    "threshold": 0.3,
+    "prediction": 1,
+    "outcome": "FP",
+    "row_id": 2,
+    "actual": 0
+  },
+  {
+    "rules": [
+      "marital_status_Married-civ-spouse = 0; follow marital_status_Married-civ-spouse <= 0.5",
+      "capital_gain = 0; follow capital_gain <= 7.07e+03",
+      "education_num = 13; follow education_num > 12.5",
+      "age = 43; follow age > 32.5"
+    ],
+    "leaf_positive_fraction": 0.2265840220385675,
+    "threshold": 0.3,
+    "prediction": 0,
+    "outcome": "FN",
+    "row_id": 120,
+    "actual": 1
+  },
+  {
+    "rules": [
+      "marital_status_Married-civ-spouse = 0; follow marital_status_Married-civ-spouse <= 0.5",
+      "capital_gain = 0; follow capital_gain <= 7.07e+03",
+      "education_num = 7; follow education_num <= 12.5",
+      "hours_per_week = 40; follow hours_per_week <= 45.5"
+    ],
+    "leaf_positive_fraction": 0.016198926950061907,
+    "threshold": 0.3,
+    "prediction": 0,
+    "outcome": "TN",
+    "row_id": 1,
+    "actual": 0
+  }
+]

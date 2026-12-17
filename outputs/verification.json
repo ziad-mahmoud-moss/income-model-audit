@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    "Python sources parse successfully",
+    "All 11 notebook code cells executed sequentially through IPython; outputs saved",
+    "Original train/test assignment preserved and exact training/validation records do not overlap",
+    "Reloaded pipeline reproduces all saved test scores and matches the recorded model hash",
+    "Test predictions independently match saved confusion counts, F1, and ROC-AUC at both operating points",
+    "Group counts cover the test set and rates use the correct positive/negative denominators",
+    "Groups with zero positive or negative denominators produce missing rates rather than misleading zeros",
+    "Selected threshold matches the fixed validation-only F1 rule",
+    "Bundled original UCI files match their source manifest hashes",
+    "Terminal entrypoint executed successfully from a different working directory and matched notebook metrics exactly",
+    "Headless Streamlit initial view, race filter, default threshold, and all saved example selections passed"
+  ],
+  "python": "3.12.16",
+  "notebook_execution": "IPython in-process, not a separate Jupyter kernel service",
+  "windows_launchers_executed": false,
+  "browser_visual_test": false,
+  "source_sha256": {
+    "app.py": "0ea95b81b8350d13dee177a55a93127f50a7507a2eab6d35b4e1876dfdb1d46f",
+    "audit.py": "63501fdb74e4306b51dd1515284c0af9d6078d3f80a61d081c681b45fec14cf3",
+    "train.py": "7dbdcc7929c401cdfea918b967ec06eaca9c41771c0c29163a94538292965e7a"
+  }
+}

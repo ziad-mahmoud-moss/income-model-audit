@@ -1,0 +1,80 @@
+{
+  "model": "DecisionTreeClassifier",
+  "parameters": {
+    "max_depth": 4,
+    "min_samples_leaf": 100,
+    "random_state": 42
+  },
+  "features": [
+    "age",
+    "education_num",
+    "capital_gain",
+    "capital_loss",
+    "hours_per_week",
+    "workclass",
+    "marital_status",
+    "occupation",
+    "relationship",
+    "native_country"
+  ],
+  "positive_class": "income >50K",
+  "split": {
+    "train": 26045,
+    "validation": 6516,
+    "test": 16281
+  },
+  "split_method": "Provided train/test files; GroupShuffleSplit on exact full training records for validation",
+  "selected_threshold": 0.3,
+  "threshold_selection": "Highest validation F1 on 0.10:0.05:0.90; ties closest to 0.50 then lower threshold",
+  "test_default": {
+    "threshold": 0.5,
+    "accuracy": 0.8447884036607088,
+    "precision": 0.7553232675183895,
+    "recall": 0.5072802912116484,
+    "f1": 0.6069373152900918,
+    "roc_auc": 0.878050877563852,
+    "pr_auc": 0.67027131342098,
+    "tn": 11803,
+    "fp": 632,
+    "fn": 1895,
+    "tp": 1951
+  },
+  "test_selected": {
+    "threshold": 0.3,
+    "accuracy": 0.7640194091272035,
+    "precision": 0.5002994011976047,
+    "recall": 0.8689547581903276,
+    "f1": 0.6349990499714991,
+    "roc_auc": 0.878050877563852,
+    "pr_auc": 0.67027131342098,
+    "tn": 9097,
+    "fp": 3338,
+    "fn": 504,
+    "tp": 3342
+  },
+  "data_checks": {
+    "duplicate_train_rows": 24,
+    "duplicate_test_rows": 5,
+    "test_rows_seen_in_original_train": 23
+  },
+  "data_files": {
+    "adult.data": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d",
+    "adult.test": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05"
+  },
+  "model_sha256": "55a22d1cb39006d902db9e5b99124617d4f3f764c0f313b1634a50357ca64cab",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "limits": [
+    "Historical data; not representative of current incomes.",
+    "Unweighted record-level metrics, not population estimates.",
+    "Official train/test assignment retained; duplicate records may cross that boundary.",
+    "Removing sex and race does not remove demographic proxies.",
+    "Group metrics are descriptive; small denominators are unstable; no fairness certification.",
+    "Educational analysis only; not justified for employment, lending, or eligibility decisions."
+  ]
+}
